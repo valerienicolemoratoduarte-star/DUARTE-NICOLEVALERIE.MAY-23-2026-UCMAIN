@@ -1,0 +1,6 @@
+Z:\II214\DUARTE,NICOLE VALERIE M\Finals\FinalExam-DuarteNicoleValerieM\FinalExam-DuarteNicoleValerieM\bin\Debug\FinalExam-DuarteNicoleValerieM.exe.config
+Z:\II214\DUARTE,NICOLE VALERIE M\Finals\FinalExam-DuarteNicoleValerieM\FinalExam-DuarteNicoleValerieM\obj\Debug\FinalExam-DuarteNicoleValerieM.exe
+Z:\II214\DUARTE,NICOLE VALERIE M\Finals\FinalExam-DuarteNicoleValerieM\FinalExam-DuarteNicoleValerieM\obj\Debug\FinalExam-DuarteNicoleValerieM.pdb
+Z:\II214\DUARTE,NICOLE VALERIE M\Finals\FinalExam-DuarteNicoleValerieM\FinalExam-DuarteNicoleValerieM\obj\Debug\FinalExam-DuarteNicoleValerieM.csprojResolveAssemblyReference.cache
+Z:\II214\DUARTE,NICOLE VALERIE M\Finals\FinalExam-DuarteNicoleValerieM\FinalExam-DuarteNicoleValerieM\bin\Debug\FinalExam-DuarteNicoleValerieM.exe
+Z:\II214\DUARTE,NICOLE VALERIE M\Finals\FinalExam-DuarteNicoleValerieM\FinalExam-DuarteNicoleValerieM\bin\Debug\FinalExam-DuarteNicoleValerieM.pdb
